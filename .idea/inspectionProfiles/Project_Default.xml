@@ -1,0 +1,51 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="bs4" />
+          <option value="cachetools" />
+          <option value="chromadb" />
+          <option value="dnspython" />
+          <option value="freezegun" />
+          <option value="google-api-python-client" />
+          <option value="google-auth" />
+          <option value="google-auth-httplib2" />
+          <option value="google-auth-oauthlib" />
+          <option value="hdbscan" />
+          <option value="ijson" />
+          <option value="jinja2" />
+          <option value="jmespath" />
+          <option value="jsonschema" />
+          <option value="jwt" />
+          <option value="kaleido" />
+          <option value="langchain-chroma" />
+          <option value="langchain-community" />
+          <option value="langchain-openai" />
+          <option value="matplotlib" />
+          <option value="numexpr" />
+          <option value="numpy" />
+          <option value="pagerduty" />
+          <option value="pandas" />
+          <option value="pdpyras" />
+          <option value="plotly" />
+          <option value="pydantic" />
+          <option value="pyjwt" />
+          <option value="python-dotenv" />
+          <option value="reportlab" />
+          <option value="seaborn" />
+          <option value="sfdc-smart-ai" />
+          <option value="simple-salesforce" />
+          <option value="tenacity" />
+          <option value="tiktoken" />
+          <option value="trino" />
+          <option value="validators" />
+          <option value="mcp" />
+          <option value="sfdc-unified-ai-evaluator" />
+          <option value="pydevd-pycharm" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
